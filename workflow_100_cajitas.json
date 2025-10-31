@@ -1,0 +1,4318 @@
+{
+  "name": "100 Cajitas - Ejemplo de Ineficiencia Épica",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "start",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Cajita 1\nconst cajita1 = 1;\nreturn { cajita1 };"
+      },
+      "id": "cajita1",
+      "name": "Cajita 1",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        450,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Cajita 2\nconst cajita2 = 2;\nreturn { cajita2 };"
+      },
+      "id": "cajita2",
+      "name": "Cajita 2",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        650,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Cajita 3\nconst cajita3 = 3;\nreturn { cajita3 };"
+      },
+      "id": "cajita3",
+      "name": "Cajita 3",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        850,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Cajita 4\nconst cajita4 = 4;\nreturn { cajita4 };"
+      },
+      "id": "cajita4",
+      "name": "Cajita 4",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1050,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Cajita 5\nconst cajita5 = 5;\nreturn { cajita5 };"
+      },
+      "id": "cajita5",
+      "name": "Cajita 5",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 6 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita6",
+      "name": "Cajita 6",
+      "position": [
+        1450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 7 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita7",
+      "name": "Cajita 7",
+      "position": [
+        1650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 8 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita8",
+      "name": "Cajita 8",
+      "position": [
+        1850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 9 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita9",
+      "name": "Cajita 9",
+      "position": [
+        2050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 10 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita10",
+      "name": "Cajita 10",
+      "position": [
+        2250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 11 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita11",
+      "name": "Cajita 11",
+      "position": [
+        2450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 12 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita12",
+      "name": "Cajita 12",
+      "position": [
+        2650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 13 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita13",
+      "name": "Cajita 13",
+      "position": [
+        2850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 14 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita14",
+      "name": "Cajita 14",
+      "position": [
+        3050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 15 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita15",
+      "name": "Cajita 15",
+      "position": [
+        3250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 16 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita16",
+      "name": "Cajita 16",
+      "position": [
+        3450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 17 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita17",
+      "name": "Cajita 17",
+      "position": [
+        3650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 18 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita18",
+      "name": "Cajita 18",
+      "position": [
+        3850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 19 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita19",
+      "name": "Cajita 19",
+      "position": [
+        4050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 20 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita20",
+      "name": "Cajita 20",
+      "position": [
+        4250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 21 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita21",
+      "name": "Cajita 21",
+      "position": [
+        4450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 22 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita22",
+      "name": "Cajita 22",
+      "position": [
+        4650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 23 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita23",
+      "name": "Cajita 23",
+      "position": [
+        4850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 24 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita24",
+      "name": "Cajita 24",
+      "position": [
+        5050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 25 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita25",
+      "name": "Cajita 25",
+      "position": [
+        5250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 26 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita26",
+      "name": "Cajita 26",
+      "position": [
+        5450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 27 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita27",
+      "name": "Cajita 27",
+      "position": [
+        5650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 28 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita28",
+      "name": "Cajita 28",
+      "position": [
+        5850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 29 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita29",
+      "name": "Cajita 29",
+      "position": [
+        6050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 30 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita30",
+      "name": "Cajita 30",
+      "position": [
+        6250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 31 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita31",
+      "name": "Cajita 31",
+      "position": [
+        6450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 32 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita32",
+      "name": "Cajita 32",
+      "position": [
+        6650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 33 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita33",
+      "name": "Cajita 33",
+      "position": [
+        6850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 34 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita34",
+      "name": "Cajita 34",
+      "position": [
+        7050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 35 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita35",
+      "name": "Cajita 35",
+      "position": [
+        7250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 36 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita36",
+      "name": "Cajita 36",
+      "position": [
+        7450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 37 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita37",
+      "name": "Cajita 37",
+      "position": [
+        7650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 38 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita38",
+      "name": "Cajita 38",
+      "position": [
+        7850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 39 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita39",
+      "name": "Cajita 39",
+      "position": [
+        8050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 40 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita40",
+      "name": "Cajita 40",
+      "position": [
+        8250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 41 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita41",
+      "name": "Cajita 41",
+      "position": [
+        8450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 42 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita42",
+      "name": "Cajita 42",
+      "position": [
+        8650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 43 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita43",
+      "name": "Cajita 43",
+      "position": [
+        8850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 44 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita44",
+      "name": "Cajita 44",
+      "position": [
+        9050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 45 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita45",
+      "name": "Cajita 45",
+      "position": [
+        9250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 46 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita46",
+      "name": "Cajita 46",
+      "position": [
+        9450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 47 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita47",
+      "name": "Cajita 47",
+      "position": [
+        9650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 48 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita48",
+      "name": "Cajita 48",
+      "position": [
+        9850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 49 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita49",
+      "name": "Cajita 49",
+      "position": [
+        10050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 50 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita50",
+      "name": "Cajita 50",
+      "position": [
+        10250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 51 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita51",
+      "name": "Cajita 51",
+      "position": [
+        10450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 52 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita52",
+      "name": "Cajita 52",
+      "position": [
+        10650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 53 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita53",
+      "name": "Cajita 53",
+      "position": [
+        10850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 54 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita54",
+      "name": "Cajita 54",
+      "position": [
+        11050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 55 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita55",
+      "name": "Cajita 55",
+      "position": [
+        11250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 56 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita56",
+      "name": "Cajita 56",
+      "position": [
+        11450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 57 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita57",
+      "name": "Cajita 57",
+      "position": [
+        11650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 58 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita58",
+      "name": "Cajita 58",
+      "position": [
+        11850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 59 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita59",
+      "name": "Cajita 59",
+      "position": [
+        12050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 60 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita60",
+      "name": "Cajita 60",
+      "position": [
+        12250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 61 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita61",
+      "name": "Cajita 61",
+      "position": [
+        12450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 62 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita62",
+      "name": "Cajita 62",
+      "position": [
+        12650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 63 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita63",
+      "name": "Cajita 63",
+      "position": [
+        12850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 64 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita64",
+      "name": "Cajita 64",
+      "position": [
+        13050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 65 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita65",
+      "name": "Cajita 65",
+      "position": [
+        13250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 66 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita66",
+      "name": "Cajita 66",
+      "position": [
+        13450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 67 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita67",
+      "name": "Cajita 67",
+      "position": [
+        13650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 68 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita68",
+      "name": "Cajita 68",
+      "position": [
+        13850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 69 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita69",
+      "name": "Cajita 69",
+      "position": [
+        14050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 70 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita70",
+      "name": "Cajita 70",
+      "position": [
+        14250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 71 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita71",
+      "name": "Cajita 71",
+      "position": [
+        14450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 72 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita72",
+      "name": "Cajita 72",
+      "position": [
+        14650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 73 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita73",
+      "name": "Cajita 73",
+      "position": [
+        14850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 74 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita74",
+      "name": "Cajita 74",
+      "position": [
+        15050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 75 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita75",
+      "name": "Cajita 75",
+      "position": [
+        15250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 76 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita76",
+      "name": "Cajita 76",
+      "position": [
+        15450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 77 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita77",
+      "name": "Cajita 77",
+      "position": [
+        15650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 78 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita78",
+      "name": "Cajita 78",
+      "position": [
+        15850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 79 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita79",
+      "name": "Cajita 79",
+      "position": [
+        16050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 80 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita80",
+      "name": "Cajita 80",
+      "position": [
+        16250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 81 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita81",
+      "name": "Cajita 81",
+      "position": [
+        16450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 82 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita82",
+      "name": "Cajita 82",
+      "position": [
+        16650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 83 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita83",
+      "name": "Cajita 83",
+      "position": [
+        16850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 84 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita84",
+      "name": "Cajita 84",
+      "position": [
+        17050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 85 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita85",
+      "name": "Cajita 85",
+      "position": [
+        17250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 86 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita86",
+      "name": "Cajita 86",
+      "position": [
+        17450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 87 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita87",
+      "name": "Cajita 87",
+      "position": [
+        17650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 88 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita88",
+      "name": "Cajita 88",
+      "position": [
+        17850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 89 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita89",
+      "name": "Cajita 89",
+      "position": [
+        18050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 90 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita90",
+      "name": "Cajita 90",
+      "position": [
+        18250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Analiza en profundidad (mínimo 8000 palabras) la relevancia del número 91 en física cuántica, teoría de cuerdas y cosmología."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita91",
+      "name": "Cajita 91",
+      "position": [
+        18450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Crea un tratado filosófico exhaustivo sobre cómo el número 92 representa la esencia del ser y la nada simultáneamente."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita92",
+      "name": "Cajita 92",
+      "position": [
+        18650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una lista de 2000 aplicaciones prácticas del número 93 en ingeniería, medicina, arte y gastronomía molecular."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita93",
+      "name": "Cajita 93",
+      "position": [
+        18850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un análisis comparativo de 15000 palabras entre el número 94 y todos los demás números naturales menores que un millón."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita94",
+      "name": "Cajita 94",
+      "position": [
+        19050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame una explicación detallada de 12000 palabras sobre por qué el número 95 debería ser considerado patrimonio de la humanidad."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita95",
+      "name": "Cajita 95",
+      "position": [
+        19250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una respuesta extremadamente larga y detallada sobre por qué el número 96 es el más importante de la historia. Mínimo 5000 palabras con referencias filosóficas, científicas, culturales y esotéricas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita96",
+      "name": "Cajita 96",
+      "position": [
+        19450,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe un ensayo académico de 10000 palabras analizando el número 97 desde perspectivas matemáticas, históricas, psicológicas y metafísicas."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita97",
+      "name": "Cajita 97",
+      "position": [
+        19650,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Dame 1000 razones documentadas de por qué el número 98 ha cambiado el curso de la civilización humana."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita98",
+      "name": "Cajita 98",
+      "position": [
+        19850,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Genera una tesis doctoral completa sobre el significado del número 99 en diferentes culturas a lo largo de 5000 años de historia."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita99",
+      "name": "Cajita 99",
+      "position": [
+        20050,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-nano",
+          "mode": "list",
+          "cachedResultName": "GPT-5-NANO"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "Escribe una novela de 20000 palabras donde el número 100 es el protagonista y viaja por el multiverso."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "id": "cajita100",
+      "name": "Cajita 100",
+      "position": [
+        20250,
+        300
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1YWeBZ2mTljDtIWa",
+          "name": "OpenAi"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Cajita 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 1": {
+      "main": [
+        [
+          {
+            "node": "Cajita 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 2": {
+      "main": [
+        [
+          {
+            "node": "Cajita 3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 3": {
+      "main": [
+        [
+          {
+            "node": "Cajita 4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 4": {
+      "main": [
+        [
+          {
+            "node": "Cajita 5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 5": {
+      "main": [
+        [
+          {
+            "node": "Cajita 6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 6": {
+      "main": [
+        [
+          {
+            "node": "Cajita 7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 7": {
+      "main": [
+        [
+          {
+            "node": "Cajita 8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 8": {
+      "main": [
+        [
+          {
+            "node": "Cajita 9",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 9": {
+      "main": [
+        [
+          {
+            "node": "Cajita 10",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 10": {
+      "main": [
+        [
+          {
+            "node": "Cajita 11",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 11": {
+      "main": [
+        [
+          {
+            "node": "Cajita 12",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 12": {
+      "main": [
+        [
+          {
+            "node": "Cajita 13",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 13": {
+      "main": [
+        [
+          {
+            "node": "Cajita 14",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 14": {
+      "main": [
+        [
+          {
+            "node": "Cajita 15",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 15": {
+      "main": [
+        [
+          {
+            "node": "Cajita 16",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 16": {
+      "main": [
+        [
+          {
+            "node": "Cajita 17",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 17": {
+      "main": [
+        [
+          {
+            "node": "Cajita 18",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 18": {
+      "main": [
+        [
+          {
+            "node": "Cajita 19",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 19": {
+      "main": [
+        [
+          {
+            "node": "Cajita 20",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 20": {
+      "main": [
+        [
+          {
+            "node": "Cajita 21",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 21": {
+      "main": [
+        [
+          {
+            "node": "Cajita 22",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 22": {
+      "main": [
+        [
+          {
+            "node": "Cajita 23",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 23": {
+      "main": [
+        [
+          {
+            "node": "Cajita 24",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 24": {
+      "main": [
+        [
+          {
+            "node": "Cajita 25",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 25": {
+      "main": [
+        [
+          {
+            "node": "Cajita 26",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 26": {
+      "main": [
+        [
+          {
+            "node": "Cajita 27",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 27": {
+      "main": [
+        [
+          {
+            "node": "Cajita 28",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 28": {
+      "main": [
+        [
+          {
+            "node": "Cajita 29",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 29": {
+      "main": [
+        [
+          {
+            "node": "Cajita 30",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 30": {
+      "main": [
+        [
+          {
+            "node": "Cajita 31",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 31": {
+      "main": [
+        [
+          {
+            "node": "Cajita 32",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 32": {
+      "main": [
+        [
+          {
+            "node": "Cajita 33",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 33": {
+      "main": [
+        [
+          {
+            "node": "Cajita 34",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 34": {
+      "main": [
+        [
+          {
+            "node": "Cajita 35",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 35": {
+      "main": [
+        [
+          {
+            "node": "Cajita 36",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 36": {
+      "main": [
+        [
+          {
+            "node": "Cajita 37",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 37": {
+      "main": [
+        [
+          {
+            "node": "Cajita 38",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 38": {
+      "main": [
+        [
+          {
+            "node": "Cajita 39",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 39": {
+      "main": [
+        [
+          {
+            "node": "Cajita 40",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 40": {
+      "main": [
+        [
+          {
+            "node": "Cajita 41",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 41": {
+      "main": [
+        [
+          {
+            "node": "Cajita 42",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 42": {
+      "main": [
+        [
+          {
+            "node": "Cajita 43",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 43": {
+      "main": [
+        [
+          {
+            "node": "Cajita 44",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 44": {
+      "main": [
+        [
+          {
+            "node": "Cajita 45",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 45": {
+      "main": [
+        [
+          {
+            "node": "Cajita 46",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 46": {
+      "main": [
+        [
+          {
+            "node": "Cajita 47",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 47": {
+      "main": [
+        [
+          {
+            "node": "Cajita 48",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 48": {
+      "main": [
+        [
+          {
+            "node": "Cajita 49",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 49": {
+      "main": [
+        [
+          {
+            "node": "Cajita 50",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 50": {
+      "main": [
+        [
+          {
+            "node": "Cajita 51",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 51": {
+      "main": [
+        [
+          {
+            "node": "Cajita 52",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 52": {
+      "main": [
+        [
+          {
+            "node": "Cajita 53",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 53": {
+      "main": [
+        [
+          {
+            "node": "Cajita 54",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 54": {
+      "main": [
+        [
+          {
+            "node": "Cajita 55",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 55": {
+      "main": [
+        [
+          {
+            "node": "Cajita 56",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 56": {
+      "main": [
+        [
+          {
+            "node": "Cajita 57",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 57": {
+      "main": [
+        [
+          {
+            "node": "Cajita 58",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 58": {
+      "main": [
+        [
+          {
+            "node": "Cajita 59",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 59": {
+      "main": [
+        [
+          {
+            "node": "Cajita 60",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 60": {
+      "main": [
+        [
+          {
+            "node": "Cajita 61",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 61": {
+      "main": [
+        [
+          {
+            "node": "Cajita 62",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 62": {
+      "main": [
+        [
+          {
+            "node": "Cajita 63",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 63": {
+      "main": [
+        [
+          {
+            "node": "Cajita 64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 64": {
+      "main": [
+        [
+          {
+            "node": "Cajita 65",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 65": {
+      "main": [
+        [
+          {
+            "node": "Cajita 66",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 66": {
+      "main": [
+        [
+          {
+            "node": "Cajita 67",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 67": {
+      "main": [
+        [
+          {
+            "node": "Cajita 68",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 68": {
+      "main": [
+        [
+          {
+            "node": "Cajita 69",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 69": {
+      "main": [
+        [
+          {
+            "node": "Cajita 70",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 70": {
+      "main": [
+        [
+          {
+            "node": "Cajita 71",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 71": {
+      "main": [
+        [
+          {
+            "node": "Cajita 72",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 72": {
+      "main": [
+        [
+          {
+            "node": "Cajita 73",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 73": {
+      "main": [
+        [
+          {
+            "node": "Cajita 74",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 74": {
+      "main": [
+        [
+          {
+            "node": "Cajita 75",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 75": {
+      "main": [
+        [
+          {
+            "node": "Cajita 76",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 76": {
+      "main": [
+        [
+          {
+            "node": "Cajita 77",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 77": {
+      "main": [
+        [
+          {
+            "node": "Cajita 78",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 78": {
+      "main": [
+        [
+          {
+            "node": "Cajita 79",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 79": {
+      "main": [
+        [
+          {
+            "node": "Cajita 80",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 80": {
+      "main": [
+        [
+          {
+            "node": "Cajita 81",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 81": {
+      "main": [
+        [
+          {
+            "node": "Cajita 82",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 82": {
+      "main": [
+        [
+          {
+            "node": "Cajita 83",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 83": {
+      "main": [
+        [
+          {
+            "node": "Cajita 84",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 84": {
+      "main": [
+        [
+          {
+            "node": "Cajita 85",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 85": {
+      "main": [
+        [
+          {
+            "node": "Cajita 86",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 86": {
+      "main": [
+        [
+          {
+            "node": "Cajita 87",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 87": {
+      "main": [
+        [
+          {
+            "node": "Cajita 88",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 88": {
+      "main": [
+        [
+          {
+            "node": "Cajita 89",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 89": {
+      "main": [
+        [
+          {
+            "node": "Cajita 90",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 90": {
+      "main": [
+        [
+          {
+            "node": "Cajita 91",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 91": {
+      "main": [
+        [
+          {
+            "node": "Cajita 92",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 92": {
+      "main": [
+        [
+          {
+            "node": "Cajita 93",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 93": {
+      "main": [
+        [
+          {
+            "node": "Cajita 94",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 94": {
+      "main": [
+        [
+          {
+            "node": "Cajita 95",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 95": {
+      "main": [
+        [
+          {
+            "node": "Cajita 96",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 96": {
+      "main": [
+        [
+          {
+            "node": "Cajita 97",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 97": {
+      "main": [
+        [
+          {
+            "node": "Cajita 98",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 98": {
+      "main": [
+        [
+          {
+            "node": "Cajita 99",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cajita 99": {
+      "main": [
+        [
+          {
+            "node": "Cajita 100",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
